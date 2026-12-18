@@ -1,6 +1,21 @@
 # Subjective map coordinates, each on a 0–10 scale.
 # Complexity: engineering scope; interestingness: estimated personal enjoyment.
 # Enjoyment scores are provisional: playful experiments and exploration rank highly.
+- name: Pharmacy Intelligence RAG Assistant
+  complexity: 8.5
+  interestingness: 9.5
+  url: https://order-desk-rag.vercel.app/
+  display_url: Live demo
+  related_links:
+    - name: github.com/confumbit/order-desk-rag
+      url: https://github.com/confumbit/order-desk-rag
+  description:
+    - "Built a <strong>Retrieval-Augmented Generation (RAG) assistant</strong> to help pharmacy buyers investigate customer demand, reported shortages, and missed sales opportunities that conventional sales reports cannot capture."
+    - "Combined <strong>28,462 sales and return records</strong> with <strong>4,688 WhatsApp messages</strong> across 743 conversations in English, Hinglish, and Tenglish. Buyers can compare how much of a medicine was sold with what customers requested and how staff responded."
+    - "Implemented <strong>constrained Text-to-SQL</strong> for sales analytics and <strong>hybrid retrieval</strong> combining BM25 keyword search and dense vector search using PostgreSQL and pgvector. Gemini determines whether a question requires either or both sources."
+    - "Benchmarked four query expansion strategies and combined retrieval results using <strong>Reciprocal Rank Fusion</strong>. Reranking the top 50 conversations with Gemini improved <strong>Recall@5 from 48.7% to 68.9%</strong> across 15 benchmark questions."
+    - "Built and deployed the application using <strong>Python, FastAPI, React, and TypeScript</strong>, with conversational follow-ups, adaptive evidence selection, and clickable citations that open the original conversations with supporting messages highlighted."
+
 - name: Medicare Order Procurement ERP
   complexity: 8.5
   interestingness: 6
