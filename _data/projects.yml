@@ -6,6 +6,8 @@
   interestingness: 9.5
   url: https://order-desk-rag.vercel.app/
   display_url: Live demo
+  image_path: /assets/pharmacy-intelligence-rag.png
+  image_alt: "Pharmacy Intelligence Assistant answer about medicine delivery delays, with the cited customer message highlighted in its source conversation."
   related_links:
     - name: github.com/confumbit/order-desk-rag
       url: https://github.com/confumbit/order-desk-rag
